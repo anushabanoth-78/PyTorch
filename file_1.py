@@ -1,0 +1,6 @@
+x = torch.tensor([[1, 2], [3, 4]])
+
+print(x.shape)
+print(x.dtype)
+print(x.ndim)
+print(x.size())
